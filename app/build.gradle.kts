@@ -104,8 +104,6 @@ dependencies {
     // Timber
     implementation(libs.timber)
 
-    // Splash Screen
-    implementation(libs.androidx.core.splashscreen)
 
     // ConnectSDK (for Chromecast/DLNA discovery)
     implementation(project(mapOf("path" to ":ConnectSDK")))
